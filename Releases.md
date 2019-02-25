@@ -1,7 +1,8 @@
 # Releases of SnowPlow plugin
 
-Zipped releases of the plugin can be easily installed in QGIS
-[[old-versions]] of the program.
+Zipped releases of the plugin can be easily installed in QGIS.
+
+The [[old-versions]] of the program.
 
 ## [SnowPlow v0.4](snowplow04.zip)
 ### New features
