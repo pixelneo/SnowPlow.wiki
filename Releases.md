@@ -1,6 +1,12 @@
 # Releases of SnowPlow plugin
 
 Zipped releases of the plugin can be easily installed in QGIS
+[[old-versions]] of the program.
+
+## [SnowPlow v0.4](snowplow04.zip)
+### New features
+- Display statistics for any combination of columns. Values of other columns are summed, if it makes sense.
+- Window is more responsive.
 
 ## [SnowPlow v0.3](snowplow03.zip)
 ### Features (all of them)
@@ -8,11 +14,4 @@ Zipped releases of the plugin can be easily installed in QGIS
 - Set colour for maintenance method
 - Set labels of car circuits 
 
-## [SnowPlow v0.2](snowplow02.zip)
-### New features
-- Filtering by car IDs
-- Selected cars have bigger width
-- Restore Defaults function
-- Better, more clear colours for selection 
 
-## [SnowPlow v0.1](snowplow.zip)
