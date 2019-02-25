@@ -2,7 +2,7 @@
 
 Zipped releases of the plugin can be easily installed in QGIS.
 
-The [[old-versions]] of the program.
+[[screen2.png]]
 
 ## [SnowPlow v0.4](snowplow04.zip)
 ### New features
@@ -16,3 +16,4 @@ The [[old-versions]] of the program.
 - Set labels of car circuits 
 
 
+The [[old-versions]] of the program.
