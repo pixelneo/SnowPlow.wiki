@@ -4,6 +4,11 @@ Zipped releases of the plugin can be easily installed in QGIS.
 
 [[screen2.png]]
 
+## [SnowPlow v0.6](snowplow06.zip)
+### New features
+- Column with **number of cars**.
+
+
 ## [SnowPlow v0.5](snowplow05.zip)
 ### New features
 - Display statistics for any combination of columns. Specified grouping function (sum, avg, max, min) is applied on the remaining (and numerical) columns.
