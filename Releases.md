@@ -4,10 +4,13 @@ Zipped releases of the plugin can be easily installed in QGIS.
 
 [[screen2.png]]
 
+## [SnowPlow v0.61](snowplow061.zip)
+### Bug fix
+- Now it works with grouped layers.
+
 ## [SnowPlow v0.6](snowplow06.zip)
 ### New features
 - Column with **number of cars**.
-
 
 ## [SnowPlow v0.5](snowplow05.zip)
 ### New features
