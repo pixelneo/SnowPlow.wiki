@@ -2,13 +2,15 @@
 
 Zipped releases of the plugin can be easily installed in QGIS.
 
-[[screen2.png]]
 
 ## [SnowPlow v0.7](snowplow07.zip)
 ### New features
 - Bug fixes
-- Button for reloading app and adding new layers
-- Button for clearing the colouring and labeling
+- Button for reloading app and adding new layers.
+- Button for clearing the colouring and labeling.
+- Optional settings (in json format) for names of important columns.
+
+[[screen2.png]]
 
 ## [SnowPlow v0.61](snowplow061.zip)
 ### Bug fix
